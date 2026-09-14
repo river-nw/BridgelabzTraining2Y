@@ -1,0 +1,25 @@
+START
+
+INPUT N
+
+IF N <= 1 THEN
+    PRINT "Not Prime"
+    STOP
+END IF
+
+SET isPrime = TRUE
+
+FOR i = 2 TO √N
+    IF N MOD i = 0 THEN
+        SET isPrime = FALSE
+        BREAK
+    END IF
+END FOR
+
+IF isPrime = TRUE THEN
+    PRINT "Prime"
+ELSE
+    PRINT "Not Prime"
+END IF
+
+END

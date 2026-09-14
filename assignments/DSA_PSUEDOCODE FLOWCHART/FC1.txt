@@ -1,0 +1,13 @@
+Start the algorithm.
+Input a positive integer N where N > 1.
+Initialize a variable i with the value 2. This variable will be used to check possible factors of N.
+Check the loop condition: Is i ≤ √N?
+If No, then no factor has been found, so output "Prime" and go to End.
+If Yes, continue to the next step.
+Check divisibility: Is N MOD i = 0?
+If Yes, then N is divisible by i, so output "Not Prime" and go to End.
+If No, continue to the next step.
+Increment the value of i by 1 (i ← i + 1).
+Return to Step 4 and repeat the process until all possible factors up to √N have been checked.
+If the loop ends without finding any divisor, output "Prime".
+End the algorithm.

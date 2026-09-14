@@ -1,0 +1,22 @@
+// Write a pseudocode algorithm that takes an integer N as input and returns the number with its digits
+reversed. Ensure your algorithm handles digits mathematically using loops, remainder, and integer division
+operations.
+Example 1: Input: N = 1234 -> Output: 4321
+Example 2: Input: N = 806 -> Output: 608
+
+
+START
+
+INPUT N
+
+REVERSED ← 0
+
+WHILE N > 0 DO
+    DIGIT ← N MOD 10
+    REVERSED ← (REVERSED × 10) + DIGIT
+    N ← N DIV 10
+END WHILE
+
+OUTPUT REVERSED
+
+END

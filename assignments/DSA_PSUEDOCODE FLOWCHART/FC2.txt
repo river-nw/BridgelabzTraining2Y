@@ -1,0 +1,15 @@
+Start the algorithm.
+Input the integer N whose digits are to be reversed.
+Initialize a variable REVERSED to 0. This variable will store the reversed number.
+Check the loop condition: Is N > 0?
+If No, proceed to the output step.
+If Yes, continue to the next step.
+Extract the last digit of N using:
+DIGIT ← N MOD 10
+Append the digit to the reversed number using:
+REVERSED ← (REVERSED × 10) + DIGIT
+Remove the last digit from N using integer division:
+N ← N DIV 10
+Return to Step 4 and repeat the process until N becomes 0.
+Output the value of REVERSED, which is the number with its digits reversed.
+End the algorithm.
