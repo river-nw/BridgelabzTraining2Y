@@ -1,0 +1,117 @@
+int start , end ;
+
+exeution time and time complexitiy are different concepts. 
+
+Execution time refers to the actual time taken by a program to run, which can vary based on the machine, 
+to initialize we use object 
+
+types of constructore in java include default constructor, parameterized constructor, copy constructor, and static constructor
+constructore is special type of method it does not have a return type and is used to initialize objects of a class.
+constructor are initalized in main method and are called when an object is created.
+
+
+Public Static void main(String[] args) {
+    // Example of using constructors in Java
+    MyClass obj1 = new MyClass(); // Default constructor
+    MyClass obj2 = new MyClass(10); // Parameterized constructor
+    MyClass obj3 = new MyClass(obj2); // Copy constructor
+}
+
+
+public static void main(String[] args) {
+    long start = System.nanoTime();
+    // Example of measuring execution time in Java
+    student std= new student(1,"rahul");
+    display(std);
+    end=system.nanoTime();
+    int result = (int)(end - start);
+    System.out.pprintln(result/1000) // microsecond 
+
+    public static void display(student std) {
+        System.out.println("Student ID: " + std.getId());
+        System.out.println("Student Name: " + std.getName());
+    }
+
+
+
+
+    // time complrexity
+    int array [] = new int[]{-1,0,3,4,5,2};
+    int start , end ;
+     start = System.nanoTime();
+
+     for (int i=0; i<n; i++){
+        if array[i] == target {
+            System.out.println("Element found at index: " + i);
+        }
+     }
+
+     // space complexit is have input and output space and auxilary space. 
+     // auxillary space which made by us in code  and they are made by input variable
+     // single variable is auxillary space and array is input space and output space is the result we get from the code
+     // stack stores primitive data types and heap stores objects and arrays. 
+     // the extra array we create in code is auxillary space
+
+
+
+     for (int i=0; i<n; i++){
+        System.out.println(array[i]);
+
+     }
+     time compexity is big of O(n) and space complexity is O(n) worst case 
+     average case is theta(n) and best case is omega(n)
+     omega case is for best case when there is minimum number of operations 
+     theta case is average case when there is average number of operations
+     omega(1) is best case when there is minimum number of operations
+
+     if there is 2 for loop then time complexity is O(n)
+
+for (int i=0; i<n; i++){
+    for (int j=0; j<m; j++){
+        System.out.println(array[i]);
+    }
+}
+time complexity is O(n * m)
+average case is theta(n * m) and best case is omega(n * m)
+space complexity is O(1) because we are not using any extra space in this code.
+
+login time complexity is O(1) because we are not using any extra space in this code.
+binary search time complexity is O(log n) because we are dividing the array into half in each iteration.
+o(n) best case is o(1) when the element is found in the first iteration
+
+merge sort time complexity is O(n log n) because we are dividing the array into half in each iteration and then merging the sorted arrays.
+
+
+#for (int i=0; i<n; i++){ // variable is i,n so space complexity is O(1) because we are not using any extra space in this code.
+
+}
+
+tow pointer technique is used to reduce the time complexity of the code.
+
+
+class Solution {
+    public int reverse(int x) {
+        int result = 0;
+        
+        int INT_MAX = Integer.MAX_VALUE; 
+        int INT_MIN = Integer.MIN_VALUE; 
+        
+        while (x != 0) {
+           int digit = x % 10;
+            x /= 10;
+            
+            if (result > INT_MAX / 10 || (result == INT_MAX / 10 && digit > 7)) {
+                return 0;
+            }
+
+            if (result < INT / max_MIN / 10 || (result == INT_MIN / 10 && digit < -8)) {
+                return 0;
+            }
+            
+            result = result * 10 + digit; 
+        }
+        
+        return result; 
+    }
+
+}

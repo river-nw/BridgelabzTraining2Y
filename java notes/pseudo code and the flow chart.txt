@@ -1,0 +1,22 @@
+pseudo code and the flow chart 
+flow chart is to visuslize
+swap two numbers without using 3rd  variable 
+start - process - end 
+
+start 
+read a,b
+a <- a+b = 10 +20 = 30
+b <- a-b = 30-20 = 10
+
+
+FLOW CHART 
+
+[start]
+   |
+ [a,b]
+   |
+[a=a+b ; b=a-b ; a= a-b; ]
+   |
+[print a,b]
+   |
+  [end]
